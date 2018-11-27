@@ -26,3 +26,4 @@ It put the generated mp4 file in<br>
 dhcp-129-59-117-197/gabe :<Code/manim 206 >ls media/videos/example_scenes/480p15
 ./  ../  SquareToCircle.mp4
 
+[gabella 20181127]
