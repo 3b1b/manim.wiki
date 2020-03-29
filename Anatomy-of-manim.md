@@ -8,7 +8,7 @@ Playing and saving animations takes place from the command line. The basic comma
 
 Any python code outside of a scene declaration is also executed when the command line calls its file. This means that code that doesn't depend explicitly on manim's functionality can be taken out of `construct(self)`. This is helpful since it prevents clutter in the definition of construct.
 
-Most classes in manim come with a `CONFIG` dictionary associated to them. This always appears at the top of class definitions. This the CONFIG for the Camera class:
+Most classes in manim come with a `CONFIG` dictionary associated to them. This always appears at the top of class definitions. This is the CONFIG for the Camera class:
 
     class Camera(object):
 
