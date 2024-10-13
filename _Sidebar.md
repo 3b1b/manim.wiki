@@ -1,0 +1,14 @@
+https://github.com/3b1b/manim.wiki.gitMachine learning is a branch of computer science that focuses on the development of algorithms and models that enable computers to learn and improve over time, based on data and experience without being explicitly programmed. It's a way for computers to identify patterns, make predictions, and improve their performance autonomously.
+
+Here are the basic components of machine learning:
+1. Data: Machine learning algorithms rely on data. This data can be structured, like in a database, or unstructured, like text or images. The quality and quantity of the data are crucial for the performance of machine learning models.
+2. Algorithms: These are the techniques and methods used to learn from data. Some common algorithms include Decision Trees, Neural Networks, Support Vector Machines, and Random Forests. Each algorithm has its strengths and weaknesses, and choosing the right algorithm for a specific problem is a key aspect of machine learning.
+3. Models: These are the result of the training process, where an algorithm learns from data. Models can make predictions or perform tasks based on the patterns they've learned from the training data.
+4. Training: This is the process of fitting the algorithm to the data. The algorithm adjusts its internal parameters through one or more iterations to minimize error. This often involves splitting the data into training and validation sets, with the model improving its performance on the validation set.
+5. Evaluation: After training, models are evaluated using various metrics, depending on the type of problem, to assess their performance. This could include accuracy, precision, recall, or other relevant metrics.
+6. Testing: Once a model is trained and evaluated, it's deployed to new, unseen data to see how well it generalizes. This step helps determine how the model will perform in the real world.
+7. Iteration: Machine learning models are rarely perfect on the first try. They often require multiple iterations, with adjustments to the algorithm, the data, or other parameters, to improve performance.
+
+Machine learning is used in a wide variety of fields, from healthcare and finance to image and speech recognition. The ultimate goal is to enable computers to learn and solve complex problems, making them more adaptable and efficient.
+
+It's important to note that machine learning often requires a good deal of expertise and resources, including powerful computers and access to large datasets, especially for more complex tasks like image or speech recognition. However, there are also many accessible tools and cloud platforms that simplify the process for developers and researchers.
